@@ -1,0 +1,39 @@
+@import './base.css';
+@import './theme.scss';
+
+#app {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+  background-color: #f5f7fa;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: #409eff;
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: #ecf5ff;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: stretch;
+  }
+
+  #app {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+}

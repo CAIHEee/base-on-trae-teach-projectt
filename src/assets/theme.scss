@@ -1,0 +1,140 @@
+@use 'element-plus/theme-chalk/src/common/var.scss' as * with (
+  $colors: (
+    'primary': (
+      'base': #409eff,
+    ),
+    'success': (
+      'base': #67c23a,
+    ),
+    'warning': (
+      'base': #e6a23c,
+    ),
+    'danger': (
+      'base': #f56c6c,
+    ),
+    'error': (
+      'base': #f56c6c,
+    ),
+    'info': (
+      'base': #909399,
+    ),
+  ),
+);
+
+// 自定义容器样式
+.container {
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+// 自定义卡片样式
+.custom-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: box-shadow 0.3s ease;
+  
+  &:hover {
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.15);
+  }
+}
+
+// 自定义标题样式
+.custom-title {
+  color: #303133;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  position: relative;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 40px;
+    height: 4px;
+    background: #409eff;
+    border-radius: 2px;
+  }
+}
+
+// 自定义按钮样式
+.custom-button {
+  background: #409eff;
+  border-color: #409eff;
+  color: white;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: #66b1ff;
+    border-color: #66b1ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(64, 158, 255, 0.3);
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// 自定义链接样式
+.custom-link {
+  color: #409eff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  
+  &:hover {
+    color: #66b1ff;
+    text-decoration: underline;
+  }
+}
+
+// 自定义表单元素样式
+.custom-input {
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+  
+  &:focus {
+    border-color: #409eff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(64, 158, 255, 0.2);
+  }
+}
+
+// 自定义表格样式
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  
+  th {
+    background: #f5f7fa;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #606266;
+  }
+  
+  td {
+    padding: 12px;
+    border-top: 1px solid #ebeef5;
+    color: #303133;
+  }
+  
+  tr:hover {
+    background: #f5f7fa;
+  }
+}
